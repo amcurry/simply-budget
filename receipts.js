@@ -1,0 +1,1 @@
+// Receipt upload and AI categorization routes
